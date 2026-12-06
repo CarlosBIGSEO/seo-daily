@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Daily · 6 dic 2026</title>
+<style>
+  :root{
+    /* TEMA OSCURO (forzado por preferencia) */
+    --bg:#101116; --bg-grad:#15161d; --surface:#1a1c24; --surface2:#20222c;
+    --ink:#f1f0ee; --ink2:#cdd0da; --muted:#9aa0b0; --line:#2c2f3a; --line2:#363a47;
+    --panel:#23262f; --on-panel:#ffffff;
+    --algo:#ff4d2e; --ia:#00b3a4; --paid:#f5a300; --tech:#1f7aec; --tools:#7c5cff; --geo:#ff3d8b; --opt:#1fae6b;
+    --local:#fd7e14; --ecom:#9c36b5; --intl:#1098ad;
+    --hero1:#1f7aec; --hero2:#7c5cff;
+    --radius:14px; --shadow:0 8px 26px rgba(0,0,0,.40); --shadow-lg:0 20px 50px rgba(0,0,0,.5);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Cambria,Georgia,"Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --maxw:1200px;
+  }
+  /* TEMA CLARO (desactivado). Para volver al modo adaptativo al sistema,
+     descomenta este bloque — ya está como prefers-color-scheme: light:
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f7f5f0; --bg-grad:#efeae0; --surface:#ffffff; --surface2:#fbfaf7;
+      --ink:#16161d; --ink2:#3a3a4a; --muted:#6b6b7b; --line:#e5e0d6; --line2:#d8d2c6;
+      --panel:#16161d; --on-panel:#ffffff;
+      --shadow:0 6px 22px rgba(40,40,70,.10); --shadow-lg:0 18px 48px rgba(40,40,70,.16);
+    }
+  }
+  */
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;color-scheme:dark}
+  body{margin:0;background:
+      radial-gradient(900px 420px at 88% -8%,color-mix(in srgb,var(--tools) 16%,transparent),transparent 60%),
+      radial-gradient(800px 400px at 5% 0%,color-mix(in srgb,var(--tech) 12%,transparent),transparent 55%),
+      linear-gradient(180deg,var(--bg-grad),var(--bg) 240px);
+    color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .topstripe{height:5px;background:linear-gradient(90deg,var(--algo),var(--paid),var(--opt),var(--ia),var(--tech),var(--tools),var(--geo))}
+  header.masthead{padding:22px 0 0}
+  .mast-row{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:14px}
+  .wordmark{display:flex;align-items:center;gap:13px}
+  .wordmark .mk{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--hero1),var(--hero2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:24px;box-shadow:var(--shadow);font-family:var(--serif)}
+  .wordmark h1{font-family:var(--serif);font-size:34px;margin:0;letter-spacing:-.5px;line-height:1}
+  .wordmark .sub{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:4px;font-weight:600}
+  .mast-meta{text-align:right;font-size:13px;color:var(--muted)}
+  .mast-meta .date{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink2);text-transform:capitalize}
+  .mast-meta .edi{margin-top:2px;letter-spacing:.05em}
+  .catnav{display:flex;gap:8px;flex-wrap:wrap;padding:13px 0 0}
+  .catnav a{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1.5px solid var(--line2);color:var(--ink2);transition:.15s}
+  .catnav a:hover{color:#fff;transform:translateY(-1px)}
+  .catnav a.algo:hover{background:var(--algo);border-color:var(--algo)}
+  .catnav a.ia:hover{background:var(--ia);border-color:var(--ia)}
+  .catnav a.paid:hover{background:var(--paid);border-color:var(--paid);color:#3a2a00}
+  .catnav a.tech:hover{background:var(--tech);border-color:var(--tech)}
+  .catnav a.tools:hover{background:var(--tools);border-color:var(--tools)}
+  .catnav a.geo:hover{background:var(--geo);border-color:var(--geo)}
+  .ticker{margin-top:16px;display:flex;align-items:center;background:var(--panel);color:var(--on-panel);border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+  .ticker .lbl{flex:0 0 auto;background:var(--algo);color:#fff;font-weight:800;font-size:12px;letter-spacing:.1em;padding:9px 14px;text-transform:uppercase;display:flex;align-items:center;gap:7px}
+  .ticker .lbl .pulse{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .ticker .track{overflow:hidden;flex:1}
+  .ticker .move{display:inline-flex;gap:34px;white-space:nowrap;padding:9px 20px;font-size:13.5px;animation:scroll 34s linear infinite}
+  .ticker .move b{color:var(--paid)}
+  .ticker:hover .move{animation-play-state:paused}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.ticker .move{animation:none}.ticker .pulse{animation:none}}
+  .kicker-h{display:flex;align-items:center;gap:12px;margin:40px 0 18px}
+  .kicker-h h2{font-family:var(--serif);font-size:23px;margin:0;letter-spacing:-.3px}
+  .kicker-h .em{font-size:22px}
+  .kicker-h::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line2),transparent)}
+  .hero{display:grid;grid-template-columns:1.55fr 1fr;gap:0;margin-top:24px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}}
+  .hero .feat{background:linear-gradient(150deg,var(--hero1),var(--hero2));color:#fff;padding:30px 32px;position:relative;overflow:hidden}
+  .hero .feat::after{content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%)}
+  .hero .feat .tag{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.18);backdrop-filter:blur(4px);padding:6px 12px;border-radius:999px}
+  .hero .feat h3{font-family:var(--serif);font-size:33px;line-height:1.14;margin:16px 0 12px;letter-spacing:-.6px}
+  .hero .feat p{font-size:16px;margin:0;color:rgba(255,255,255,.94);max-width:46ch}
+  .hero .side{background:var(--surface);padding:26px 26px}
+  .hero .side .lab{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--algo)}
+  .hero .side h4{font-family:var(--serif);font-size:18px;margin:8px 0 12px;line-height:1.3}
+  .hero .side ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+  .hero .side li{display:flex;gap:10px;font-size:14px;color:var(--ink2)}
+  .hero .side li::before{content:"▸";color:var(--tools);font-weight:800}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:920px){.grid3{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:600px){.grid3{grid-template-columns:1fr}}
+  .post{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.18s}
+  .post:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .post .ribbon{height:6px}
+  .post .body{padding:17px 18px 16px;display:flex;flex-direction:column;flex:1}
+  .post .cat{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;display:inline-flex;align-items:center;gap:7px;margin-bottom:9px}
+  .post .cat .dot{width:8px;height:8px;border-radius:50%}
+  .post .badge{margin-left:auto;font-size:9.5px;font-weight:800;letter-spacing:.06em;color:#fff;padding:2px 8px;border-radius:999px}
+  .post h3{font-family:var(--serif);font-size:18.5px;line-height:1.26;margin:0 0 9px;letter-spacing:-.2px}
+  .post p{font-size:13.5px;color:var(--ink2);margin:0 0 13px}
+  .post .src{margin-top:auto;font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line2);padding-top:10px}
+  .post .src a{color:var(--muted);font-weight:600;border-bottom:1px solid transparent}
+  .post .src a:hover{color:var(--tech);border-color:var(--tech)}
+  .a-algo .ribbon{background:var(--algo)} .a-algo .cat{color:var(--algo)} .a-algo .dot{background:var(--algo)} .a-algo .badge{background:var(--algo)}
+  .a-ia .ribbon{background:var(--ia)} .a-ia .cat{color:var(--ia)} .a-ia .dot{background:var(--ia)} .a-ia .badge{background:var(--ia)}
+  .a-paid .ribbon{background:var(--paid)} .a-paid .cat{color:#b97a00} .a-paid .dot{background:var(--paid)} .a-paid .badge{background:var(--paid);color:#3a2a00}
+  .a-tech .ribbon{background:var(--tech)} .a-tech .cat{color:var(--tech)} .a-tech .dot{background:var(--tech)} .a-tech .badge{background:var(--tech)}
+  .a-tools .ribbon{background:var(--tools)} .a-tools .cat{color:var(--tools)} .a-tools .dot{background:var(--tools)} .a-tools .badge{background:var(--tools)}
+  .a-geo .ribbon{background:var(--geo)} .a-geo .cat{color:var(--geo)} .a-geo .dot{background:var(--geo)} .a-geo .badge{background:var(--geo)}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:760px){.grid2{grid-template-columns:1fr}}
+  .tcard{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--tools);border-radius:var(--radius);padding:18px 19px;box-shadow:var(--shadow);transition:.15s}
+  .tcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .tcard .top{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+  .tcard .ico{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:color-mix(in srgb,var(--tools) 16%,var(--surface));flex:0 0 auto}
+  .tcard h3{font-family:var(--serif);font-size:18px;margin:0;line-height:1.2}
+  .tcard .pill{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--tools);color:#fff;padding:3px 9px;border-radius:999px}
+  .tcard p{font-size:13.5px;color:var(--ink2);margin:0 0 10px}
+  .tcard .use{font-size:12.5px;background:var(--surface2);border:1px solid var(--line);border-radius:9px;padding:9px 11px;color:var(--ink2)}
+  .tcard .use b{color:var(--ink)}
+  .tcard .use a{color:var(--tech);font-weight:700}
+  .sec-ia .tcard{border-left-color:var(--ia)} .sec-ia .ico{background:color-mix(in srgb,var(--ia) 16%,var(--surface))} .sec-ia .pill{background:var(--ia)}
+  .sec-opt .tcard{border-left-color:var(--opt)} .sec-opt .ico{background:color-mix(in srgb,var(--opt) 16%,var(--surface))} .sec-opt .pill{background:var(--opt)}
+  .tags{display:flex;gap:7px;margin-top:11px;flex-wrap:wrap}
+  .tags .t{font-size:10.5px;font-weight:700;letter-spacing:.03em;padding:3px 9px;border-radius:7px;border:1px solid var(--line2);color:var(--ink2)}
+  .tags .t.hi{background:color-mix(in srgb,var(--opt) 18%,transparent);border-color:transparent;color:var(--opt)}
+  .tags .t.mid{background:color-mix(in srgb,var(--paid) 20%,transparent);border-color:transparent;color:#b97a00}
+  .tags .t.low{background:color-mix(in srgb,var(--tech) 16%,transparent);border-color:transparent;color:var(--tech)}
+  .metric{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+  @media(max-width:760px){.metric{grid-template-columns:1fr}}
+  .metric .big{background:linear-gradient(150deg,var(--ia),#0a7d73);color:#fff;padding:30px 32px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+  .metric .big::after{content:"";position:absolute;right:-50px;top:-50px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%)}
+  .metric .big .num{font-family:var(--serif);font-size:62px;font-weight:800;line-height:1;letter-spacing:-1px}
+  .metric .big .lab{font-size:15px;margin-top:10px;max-width:26ch;color:rgba(255,255,255,.95);position:relative}
+  .metric .big .trend{margin-top:16px;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;width:fit-content}
+  .metric .bars{background:var(--surface);padding:24px 28px;display:flex;flex-direction:column;gap:16px;justify-content:center}
+  .metric .bar .br-top{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin-bottom:7px;color:var(--ink2)}
+  .metric .bar .br-top b{color:var(--ink);font-weight:600}
+  .metric .bar .br-top .v{font-family:var(--serif);font-weight:800;color:var(--ink);flex:0 0 auto}
+  .metric .bar .track{height:9px;border-radius:6px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+  .metric .bar .fill{height:100%;border-radius:6px;background:var(--tech)}
+  /* GRÁFICO DE LÍNEAS */
+  .chart{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 24px 14px;box-shadow:var(--shadow)}
+  .chart .ch-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+  .chart .ch-title{font-family:var(--serif);font-size:18px;font-weight:700;color:var(--ink)}
+  .chart .ch-sub{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .chart .ch-src{font-size:11px;color:var(--muted);background:var(--surface2);border:1px solid var(--line);padding:4px 10px;border-radius:999px;white-space:nowrap}
+  .chart .ch-canvas{width:100%}
+  .chart svg{width:100%;height:auto;display:block}
+  .chart .gl{stroke:var(--line);stroke-width:1}
+  .chart .ln{fill:none;stroke:var(--ia);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+  .chart .dot{fill:var(--surface);stroke:var(--ia);stroke-width:2.5}
+  .chart .vlab{fill:var(--ink);font-size:12px;font-weight:700;font-family:var(--serif)}
+  .chart .xlab{fill:var(--muted);font-size:11px}
+  /* SEO POR VERTICAL */
+  .vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.vgrid{grid-template-columns:1fr}}
+  .vert{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--local);border-radius:var(--radius);padding:17px 18px;box-shadow:var(--shadow)}
+  .vert .vh{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+  .vert .vh .vi{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-size:17px;flex:0 0 auto}
+  .vert .vh h3{font-family:var(--serif);font-size:17px;margin:0;line-height:1}
+  .vert .vh .cnt{margin-left:auto;font-size:11px;font-weight:800;color:var(--muted);background:var(--surface2);border:1px solid var(--line);padding:2px 9px;border-radius:999px}
+  .vert ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:13px}
+  .vert li{position:relative;padding-left:15px}
+  .vert li::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%}
+  .vert .vt{font-size:13.5px;margin:0 0 3px;color:var(--ink);line-height:1.32;font-weight:600}
+  .vert .vsrc a{font-size:11px;color:var(--muted)}
+  .vert .vsrc a:hover{color:var(--tech)}
+  .vert .empty{font-size:13px;color:var(--muted);font-style:italic;padding:6px 0 4px}
+  .vert.v-local{border-top-color:var(--local)} .vert.v-local .vi{background:color-mix(in srgb,var(--local) 18%,var(--surface))} .vert.v-local li::before{background:var(--local)}
+  .vert.v-ecom{border-top-color:var(--ecom)} .vert.v-ecom .vi{background:color-mix(in srgb,var(--ecom) 18%,var(--surface))} .vert.v-ecom li::before{background:var(--ecom)}
+  .vert.v-intl{border-top-color:var(--intl)} .vert.v-intl .vi{background:color-mix(in srgb,var(--intl) 18%,var(--surface))} .vert.v-intl li::before{background:var(--intl)}
+  .agenda{position:relative;display:flex;flex-direction:column;gap:16px}
+  .ag-item{display:grid;grid-template-columns:60px 1fr;gap:18px;position:relative}
+  .ag-item::before{content:"";position:absolute;left:29px;top:60px;height:calc(100% - 44px);width:2px;background:var(--line2);z-index:0}
+  .ag-item:last-child::before{display:none}
+  .ag-date{position:relative;z-index:1;width:60px;height:60px;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:var(--shadow);font-family:var(--serif)}
+  .ag-date .d{font-size:23px;font-weight:800;line-height:1}
+  .ag-date .m{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.92;margin-top:1px}
+  .ag-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 17px;box-shadow:var(--shadow);transition:.15s}
+  .ag-card:hover{transform:translateX(3px);box-shadow:var(--shadow-lg)}
+  .ag-card .ag-cat{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:5px}
+  .ag-card h3{font-family:var(--serif);font-size:17px;margin:0 0 5px;line-height:1.25}
+  .ag-card p{font-size:13px;color:var(--ink2);margin:0}
+  .ag-item.a-algo .ag-date{background:var(--algo)} .ag-item.a-algo .ag-cat{color:var(--algo)}
+  .ag-item.a-ia .ag-date{background:var(--ia)} .ag-item.a-ia .ag-cat{color:var(--ia)}
+  .ag-item.a-paid .ag-date{background:var(--paid);color:#3a2a00} .ag-item.a-paid .ag-cat{color:#b97a00}
+  .ag-item.a-tech .ag-date{background:var(--tech)} .ag-item.a-tech .ag-cat{color:var(--tech)}
+  .ag-item.a-tools .ag-date{background:var(--tools)} .ag-item.a-tools .ag-cat{color:var(--tools)}
+  .ag-item.a-geo .ag-date{background:var(--geo)} .ag-item.a-geo .ag-cat{color:var(--geo)}
+  .tips{background:linear-gradient(135deg,color-mix(in srgb,var(--tech) 12%,var(--surface)),color-mix(in srgb,var(--tools) 10%,var(--surface)));border:1px solid var(--line);border-radius:18px;padding:24px 26px;box-shadow:var(--shadow)}
+  .tips ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.tips ul{grid-template-columns:1fr}}
+  .tips li{display:flex;gap:13px;font-size:14px;color:var(--ink2)}
+  .tips li .n{flex:0 0 30px;height:30px;border-radius:9px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--tools);font-family:var(--serif)}
+  .tips li b{color:var(--ink)}
+  .team{margin-top:22px;background:var(--panel);color:var(--on-panel);border-radius:18px;padding:24px 28px;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+  .team::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 90% 0%,rgba(124,92,255,.4),transparent 60%);pointer-events:none}
+  .team h3{font-family:var(--serif);font-size:21px;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+  .team .items{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}
+  @media(max-width:760px){.team .items{grid-template-columns:1fr}}
+  .team .it{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:15px 16px}
+  .team .it .num{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--paid);letter-spacing:.1em}
+  .team .it p{margin:6px 0 0;font-size:13.5px;color:rgba(255,255,255,.92)}
+  .team .it p b{color:#fff}
+  footer{margin:46px 0 36px;padding-top:22px;border-top:3px solid var(--ink);color:var(--muted);font-size:12.5px}
+  footer .ft-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+  footer .srclist{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  footer .srclist a{font-size:11.5px;background:var(--surface);border:1px solid var(--line);padding:5px 11px;border-radius:999px;color:var(--muted);font-weight:600}
+  footer .srclist a:hover{color:var(--tech);border-color:var(--tech)}
+  footer .archive-link{font-family:var(--serif);font-size:15px;font-weight:700;color:var(--ink2)}
+  footer .archive-link:hover{color:var(--tools)}
+</style>
+</head>
+<body>
+<div class="topstripe"></div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="mast-row">
+      <div class="wordmark">
+        <div class="mk">S</div>
+        <div>
+          <h1>SEO&nbsp;Daily</h1>
+          <span class="sub">El parte diario de búsqueda · IA · paid</span>
+        </div>
+      </div>
+      <div class="mast-meta">
+        <div class="date">domingo, 6 de diciembre de 2026</div>
+        <div class="edi">Edición automática · 08:47 CET</div>
+      </div>
+    </div>
+    <nav class="catnav">
+      <a class="algo" href="#noticias">Algoritmo</a>
+      <a class="ia" href="#noticias">IA &amp; Búsqueda</a>
+      <a class="paid" href="#noticias">Paid / PPC</a>
+      <a class="tech" href="#noticias">SEO Técnico</a>
+      <a class="tools" href="#herramientas">Herramientas</a>
+      <a class="geo" href="#noticias">GEO</a>
+    </nav>
+    <div class="ticker">
+      <div class="lbl"><span class="pulse"></span>En portada</div>
+      <div class="track"><div class="move" id="tk">
+        <span>🔴 <b>Anuncios en AI Overviews</b> ya aceptan coincidencia exacta y de frase con intención comercial</span>
+        <span>⚙️ <b>Core Update de diciembre</b> sigue sin fecha de arranque, aunque Google debe avisar antes del 17-D</span>
+        <span>📈 <b>Clics de IA al 13,6%</b> del total en Google, +1% trimestral frente a -14% en clics tradicionales</span>
+        <span>💸 <b>Performance Max</b> con pago por lead ya no tiene tope de gasto diario</span>
+        <span>🧠 <b>GEO</b>: citar fuentes externas dispara +115% la visibilidad de las páginas que no son top 3</span>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="feat">
+      <span class="tag">⚡ Lo más importante hoy</span>
+      <h3>Google deja entrar los anuncios de coincidencia exacta y de frase en AI Overviews y AI Mode</h3>
+      <p>Google ha confirmado en su documentación de ayuda que las keywords exact match y phrase match de Search ya pueden servir anuncios dentro de AI Overviews y AI Mode cuando la consulta muestra intención comercial directa, sin necesidad de broad match, Performance Max o AI Max. El cambio documental es de finales de octubre, pero se ha extendido por la comunidad PPC esta primera semana de diciembre. De momento no hay forma de aislar esas impresiones en los informes.</p>
+    </div>
+    <div class="side">
+      <div class="lab">Por qué te importa</div>
+      <h4>Qué revisar en tu cuenta de Ads esta semana</h4>
+      <ul>
+        <li>Localiza qué campañas con exact/phrase match ya muestran impresiones en consultas de intención comercial directa.</li>
+        <li>No necesitas migrar a broad match ni activar Performance Max solo para aparecer dentro de AI Overviews.</li>
+        <li>Vigila el CPA en términos de marca: más superficies compitiendo por el mismo clic.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="kicker-h"><span class="em">📊</span><h2>El dato del día</h2></div>
+  <div class="metric">
+    <div class="big">
+      <span class="num">13,6%</span>
+      <span class="lab">de los clics de búsqueda de un sitio medio en Google ya proceden de AI Overviews y AI Mode</span>
+      <span class="trend">▲ +1% trimestral en clics de IA (sep-nov) frente a -14% en clics tradicionales</span>
+    </div>
+    <div class="bars">
+      <div class="bar"><div class="br-top"><b>Ads en el local pack (búsquedas rastreadas)</b><span class="v">22%</span></div><div class="track"><div class="fill" style="width:22%;background:var(--paid)"></div></div></div>
+      <div class="bar"><div class="br-top"><b>Local Services Ads (búsquedas rastreadas)</b><span class="v">31%</span></div><div class="track"><div class="fill" style="width:31%;background:var(--tools)"></div></div></div>
+      <div class="bar"><div class="br-top"><b>Cuota de Performance Max en el gasto de Black Friday</b><span class="v">90%</span></div><div class="track"><div class="fill" style="width:90%;background:var(--ia)"></div></div></div>
+      <div class="bar"><div class="br-top"><b>Caída de clics tradicionales en Google (sep-nov)</b><span class="v">-14%</span></div><div class="track"><div class="fill" style="width:14%;background:var(--algo)"></div></div></div>
+    </div>
+  </div>
+
+  <div class="kicker-h"><span class="em">📈</span><h2>Tendencia del sector</h2></div>
+  <div class="chart">
+    <div class="ch-head">
+      <div><div class="ch-title">Presencia de AI Overviews en las búsquedas de EE. UU.</div><div class="ch-sub">% de búsquedas con AI Overviews · interanual</div></div>
+      <div class="ch-src">Fuente: Similarweb (vía Search Engine Roundtable)</div>
+    </div>
+    <div id="linechart" class="ch-canvas"></div>
+  </div>
+
+  <div class="kicker-h" id="noticias"><span class="em">📰</span><h2>Titulares de hoy</h2></div>
+  <div class="grid3">
+    <article class="post a-paid">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>Paid / PPC <span class="badge">En curso</span></div>
+        <h3>Los anuncios de coincidencia exacta y de frase ya entran en AI Overviews y AI Mode</h3>
+        <p>Google confirmó en su documentación de ayuda que las keywords exact match y phrase match de Search son aptas para servir anuncios dentro de las experiencias de IA cuando la consulta muestra intención comercial directa, sin necesitar broad match, Performance Max o AI Max. El cambio es de finales de octubre, pero se ha extendido por la comunidad PPC esta primera semana de diciembre.</p>
+        <div class="src">Fuente: <a href="https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/" target="_blank" rel="noopener">PPC Land</a></div>
+      </div>
+    </article>
+    <article class="post a-algo">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>Algoritmo <span class="badge">Preanunciado</span></div>
+        <h3>El Core Update de diciembre sigue sin fecha, pero ahora tiene un motivo regulatorio</h3>
+        <p>Google anunció el 24 de noviembre que lanzará en diciembre un core update centrado en entender mejor preguntas largas y complejas y en resultados personalizados. Es la primera vez que lo preanuncia, y el motivo parece ser la obligación de aviso previo de cambios de ranking que la Competition and Markets Authority británica le impuso, con plazo de cumplimiento el 17 de diciembre.</p>
+        <div class="src">Fuente: <a href="https://rankmath.com/google-update/december-2026-core-update/" target="_blank" rel="noopener">Rank Math</a></div>
+      </div>
+    </article>
+    <article class="post a-ia">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>IA &amp; Búsqueda <span class="badge">Dato</span></div>
+        <h3>Los clics de IA pesan ya el 13,6% del total, mientras los tradicionales caen un 14%</h3>
+        <p>Un nuevo estudio sobre un sitio medio muestra que, entre septiembre y noviembre, los clics procedentes de AI Overviews y AI Mode subieron solo un 1% mientras los clics de resultados tradicionales cayeron un 14%. En conjunto, las superficies de IA ya representan el 13,6% de todos los clics de búsqueda que recibe un sitio.</p>
+        <div class="src">Fuente: <a href="https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770" target="_blank" rel="noopener">Search Engine Land</a></div>
+      </div>
+    </article>
+    <article class="post a-paid">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>Paid / PPC</div>
+        <h3>Performance Max con pago por lead se libra del límite de gasto diario</h3>
+        <p>Google ha confirmado que las campañas de Performance Max orientadas a pago por lead no están sujetas al tope habitual de gasto diario (el doble del presupuesto medio), solo a un límite mensual. Una excepción útil para cuentas con picos de demanda estacional muy marcados.</p>
+        <div class="src">Fuente: <a href="https://ppc.land/googles-2x-daily-spending-limit-does-not-apply-to-pay-per-lead-pmax" target="_blank" rel="noopener">PPC Land</a></div>
+      </div>
+    </article>
+    <article class="post a-tech">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>SEO Técnico</div>
+        <h3>El INP deja de ser cosa solo de Chrome: Firefox y Safari ya lo miden</h3>
+        <p>Firefox y Safari han sumado soporte de INP a sus propias herramientas de rendimiento, así que Core Web Vitals deja de depender de un único motor para su medición. Los umbrales de "aprobado" no cambian: LCP por debajo de 2,5s, INP por debajo de 200ms y CLS por debajo de 0,1.</p>
+        <div class="src">Fuente: <a href="https://webvitals.tools/blog/google-core-web-vitals-update-2026/" target="_blank" rel="noopener">WebVitals.tools</a></div>
+      </div>
+    </article>
+    <article class="post a-tools">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>Herramientas</div>
+        <h3>Screaming Frog integra la API v3 de Ahrefs antes de que se jubile la v2</h3>
+        <p>La SEO Spider ya permite consultar datos de la nueva API de Ahrefs (Ahrefs Connect) desde cualquier plan de pago, no solo el enterprise, justo antes de que Ahrefs retire su API v2. Un movimiento que mantiene al crawler como estándar de las auditorías técnicas en 2026.</p>
+        <div class="src">Fuente: <a href="https://www.screamingfrog.co.uk/blog/seo-spider-23/" target="_blank" rel="noopener">Screaming Frog</a></div>
+      </div>
+    </article>
+    <article class="post a-geo">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>GEO</div>
+        <h3>GEO ya tiene su libro de referencia — y no es lo mismo que SEO</h3>
+        <p>El nuevo libro "Generative Engine Optimization: The Definitive Guide to AI SEO" distingue entre posicionar un documento en una lista (SEO) y conseguir que un modelo generativo te cite (GEO), con las menciones de terceros y el posicionamiento de marca como palancas clave. El solapamiento entre los enlaces top de Google y las fuentes citadas por IA sigue cayendo, de un 70% a menos de un 20%.</p>
+        <div class="src">Fuente: <a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener">Wikipedia</a></div>
+      </div>
+    </article>
+    <article class="post a-ia">
+      <div class="ribbon"></div>
+      <div class="body">
+        <div class="cat"><span class="dot"></span>IA &amp; Búsqueda</div>
+        <h3>Gemini 4 Neon llega a AI Mode en todo el mundo</h3>
+        <p>Google ha desplegado Gemini 4 Neon dentro de AI Mode para cuentas suscritas a nivel global, permitiendo flujos de investigación más largos sin salir de google.com. En paralelo, la Inteligencia Personal de AI Mode amplía sus fuentes a Google Drive y Google Wallet, sumándose a Gmail, Calendar y Photos.</p>
+        <div class="src">Fuente: <a href="https://explainx.ai/blog/google-gemini-4-neon-search-ai-mode-global-december-2026" target="_blank" rel="noopener">ExplainX</a></div>
+      </div>
+    </article>
+  </div>
+
+  <div class="kicker-h"><span class="em">🎯</span><h2>SEO por vertical</h2></div>
+  <div class="vgrid">
+    <div class="vert v-local">
+      <div class="vh"><div class="vi">🏪</div><h3>SEO Local</h3><span class="cnt">2</span></div>
+      <ul>
+        <li><p class="vt">Los anuncios dentro del local pack se disparan: del 1% al 22% de las búsquedas rastreadas en un año</p><span class="vsrc"><a href="https://www.sterlingsky.ca/the-state-of-local-seo-in-2026/" target="_blank" rel="noopener">SterlingSky</a></span></li>
+        <li><p class="vt">Local Services Ads casi triplica su presencia, del 11% al 31% de las búsquedas rastreadas</p><span class="vsrc"><a href="https://www.sterlingsky.ca/the-state-of-local-seo-in-2026/" target="_blank" rel="noopener">SterlingSky</a></span></li>
+      </ul>
+    </div>
+    <div class="vert v-ecom">
+      <div class="vh"><div class="vi">🛒</div><h3>E-commerce</h3><span class="cnt">2</span></div>
+      <ul>
+        <li><p class="vt">El Black Friday deja una subida de ventas mucho más floja: el gasto en Google Shopping cae un 12% en Europa</p><span class="vsrc"><a href="https://searchengineland.com/black-friday-2026-google-shopping-revenue-falls-12-across-european-advertisers-503734" target="_blank" rel="noopener">Search Engine Land</a></span></li>
+        <li><p class="vt">Merchant Center exigirá imágenes de 500×500px como mínimo a partir de enero de 2027</p><span class="vsrc"><a href="https://topcited.ai/blog/ecommerce-schema" target="_blank" rel="noopener">TopCited</a></span></li>
+      </ul>
+    </div>
+    <div class="vert v-intl">
+      <div class="vh"><div class="vi">🌍</div><h3>SEO Internacional</h3><span class="cnt">1</span></div>
+      <ul>
+        <li><p class="vt">Los errores de hreflang siguen causando entre el 60% y el 80% de los fallos de SEO multipaís</p><span class="vsrc"><a href="https://fluxwriter.com/blog/multilingual-international-seo-2026" target="_blank" rel="noopener">FluxWriter</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="kicker-h"><span class="em">🗓️</span><h2>En el radar · próximos cambios con fecha</h2></div>
+  <div class="agenda">
+    <div class="ag-item a-algo">
+      <div class="ag-date"><span class="d">17</span><span class="m">dic</span></div>
+      <div class="ag-card">
+        <div class="ag-cat">Algoritmo</div>
+        <h3>Plazo de la CMA británica para el aviso previo de ranking</h3>
+        <p>Google debe cumplir antes de esta fecha con la obligación de avisar con antelación de cambios relevantes de ranking que le impuso el regulador de competencia del Reino Unido; es el motivo por el que preanunció el core update de diciembre.</p>
+      </div>
+    </div>
+    <div class="ag-item a-tech">
+      <div class="ag-date"><span class="d">1</span><span class="m">ene</span></div>
+      <div class="ag-card">
+        <div class="ag-cat">SEO Técnico</div>
+        <h3>Resolución mínima de imagen de 500×500px, obligatoria en Merchant Center</h3>
+        <p>A partir de esta fecha, Google exige esa resolución mínima en las imágenes de producto del feed; revisa ya los catálogos con imágenes antiguas o de baja calidad.</p>
+      </div>
+    </div>
+    <div class="ag-item a-ia">
+      <div class="ag-date"><span class="d">~</span><span class="m">2027</span></div>
+      <div class="ag-card">
+        <div class="ag-cat">IA &amp; Búsqueda</div>
+        <h3>Google Search se transformaría en un "agente de conocimiento personal"</h3>
+        <p>Según el informe mensual de Search Engine Roundtable, Google prepara para 2027 un giro hacia un buscador más personalizado y basado en agentes; todavía sin fecha concreta, pero conviene seguirlo de cerca.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="kicker-h" id="herramientas"><span class="em">🛠️</span><h2>Stack &amp; herramientas recomendadas</h2></div>
+  <div class="grid2 sec-tools">
+    <article class="tcard">
+      <div class="top"><div class="ico">🐸</div><h3>Screaming Frog SEO Spider</h3><span class="pill">Crawler</span></div>
+      <p>La SEO Spider ya integra la API v3 de Ahrefs (Ahrefs Connect), justo antes de que se retire la v2.</p>
+      <div class="use"><b>Caso de uso:</b> consulta backlinks y Domain Rating actualizados desde cualquier plan de pago de Ahrefs sin exportar CSVs intermedios. <a href="https://www.screamingfrog.co.uk/blog/seo-spider-23/" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">📊</div><h3>Ahrefs &amp; Semrush</h3><span class="pill">AI tracking</span></div>
+      <p>Ambas plataformas han convertido el tracking de citas en AI Overviews en una función de serie, no un añadido.</p>
+      <div class="use"><b>Caso de uso:</b> añade el nuevo tracking de citas IA al informe mensual de cliente para justificar la inversión en GEO. <a href="https://geotoolbox.ai/blog/semrush-vs-ahrefs" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">📈</div><h3>Search Console · clics de IA</h3><span class="pill">Analítica</span></div>
+      <p>El nuevo desglose de clics e impresiones de AI Overviews y AI Mode ya está disponible para cualquier propiedad.</p>
+      <div class="use"><b>Caso de uso:</b> cruza esta vista con las páginas que más tráfico tradicional han perdido para separar causa (IA) de síntoma (caída). <a href="https://thenextweb.com/news/google-search-console-ai-clicks-favorites" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">🧭</div><h3>Peec.ai</h3><span class="pill">GEO</span></div>
+      <p>Panel centrado en medir cuánto y cómo te cita cada motor generativo (ChatGPT, Gemini, Perplexity).</p>
+      <div class="use"><b>Caso de uso:</b> compara la cuota de menciones de tu marca frente a la competencia antes de diseñar el plan de contenidos GEO. <a href="https://peec.ai/ai-search-geo-statistics" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+  </div>
+
+  <div class="kicker-h"><span class="em">🤖</span><h2>IA aplicada al SEO · ideas e integraciones</h2></div>
+  <div class="grid2 sec-ia">
+    <article class="tcard">
+      <div class="top"><div class="ico">🤖</div><h3>Dashboard de clics de IA</h3><span class="pill">Medición</span></div>
+      <p>Separar en informes los clics de superficies de IA de los de resultados tradicionales.</p>
+      <div class="use"><b>Cómo aplicarlo:</b> crea una vista en Looker Studio que use la nueva API de Search Console para aislar clics de AI Overviews/AI Mode y repórtala cada semana al cliente. <a href="https://thenextweb.com/news/google-search-console-ai-clicks-favorites" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">🎯</div><h3>Auditoría cruzada Ads + AIO</h3><span class="pill">Paid+SEO</span></div>
+      <p>Anticipar canibalización entre orgánico, AI Overviews y SEM ahora que exact/phrase match entra en juego.</p>
+      <div class="use"><b>Cómo aplicarlo:</b> pide a un LLM que cruce tu lista de keywords exact/phrase match con el criterio de "intención comercial directa" de Google. <a href="https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">📚</div><h3>Reescritura con fuentes citables</h3><span class="pill">GEO</span></div>
+      <p>Subir la citabilidad de fichas y artículos añadiendo referencias externas fiables.</p>
+      <div class="use"><b>Cómo aplicarlo:</b> usa un LLM para sugerir qué estudios o terceros citar en cada página; el estudio de Princeton muestra que esto beneficia sobre todo a páginas fuera del top 3. <a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">🌍</div><h3>Auditor de hreflang por IA</h3><span class="pill">Internacional</span></div>
+      <p>Detectar enlaces de retorno rotos entre versiones de idioma antes de que lo note Google.</p>
+      <div class="use"><b>Cómo aplicarlo:</b> pega tu sitemap multi-idioma a un modelo con razonamiento y pídele que localice anotaciones hreflang sin su correspondiente enlace de vuelta. <a href="https://fluxwriter.com/blog/multilingual-international-seo-2026" target="_blank" rel="noopener">Más info →</a></div>
+    </article>
+  </div>
+
+  <div class="kicker-h"><span class="em">⚡</span><h2>Quick wins · ideas de optimización</h2></div>
+  <div class="grid2 sec-opt">
+    <article class="tcard">
+      <div class="top"><div class="ico">🖼️</div><h3>Revisa el extractor de imágenes en tus PMax nuevas</h3></div>
+      <p>Desde el 4 de diciembre viene activado por defecto en cada campaña nueva, no a nivel de cuenta; decide caso a caso si quieres que Google use las imágenes de tu landing.</p>
+      <div class="tags"><span class="t mid">Impacto medio</span><span class="t low">Esfuerzo bajo</span></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">📦</div><h3>Declara disponibilidad explícita en el feed</h3></div>
+      <p>Usa OutOfStock, BackOrder, PreOrder, SoldOut o Discontinued en el Offer en vez de dejarlo implícito; mejora la elegibilidad en Shopping y AI Mode.</p>
+      <div class="tags"><span class="t hi">Impacto alto</span><span class="t low">Esfuerzo bajo</span></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">🔗</div><h3>Cierra el bucle de hreflang</h3></div>
+      <p>Audita que cada versión de idioma enlace de vuelta a todas las demás; es la causa de la mayoría de fallos de SEO internacional.</p>
+      <div class="tags"><span class="t hi">Impacto alto</span><span class="t mid">Esfuerzo medio</span></div>
+    </article>
+    <article class="tcard">
+      <div class="top"><div class="ico">📞</div><h3>No dependas solo del botón de llamada del perfil</h3></div>
+      <p>Con las llamadas desde el Business Profile cayendo, añade WhatsApp o formulario como alternativa visible en ficha y web.</p>
+      <div class="tags"><span class="t mid">Impacto medio</span><span class="t low">Esfuerzo bajo</span></div>
+    </article>
+  </div>
+
+  <div class="kicker-h"><span class="em">💡</span><h2>Consejos del día</h2></div>
+  <div class="tips">
+    <ul>
+      <li><span class="n">1</span><div><b>No migres a broad match solo por entrar en AI Overviews.</b> Las keywords exactas con intención comercial ya son aptas, revisa antes de remover nada.</div></li>
+      <li><span class="n">2</span><div><b>Documenta el estado de tus páginas clave antes del core update de diciembre.</b> Sin fecha de arranque, mejor llegar con los deberes hechos.</div></li>
+      <li><span class="n">3</span><div><b>Separa clics de IA y clics tradicionales en tus informes.</b> Ambos suman al total, pero cuentan historias distintas.</div></li>
+      <li><span class="n">4</span><div><b>Haz que ficha de producto, schema y Merchant Center digan exactamente lo mismo.</b> Google lo exige de forma explícita para 2026.</div></li>
+      <li><span class="n">5</span><div><b>En contenido optimizado para GEO, cita siempre fuentes externas fiables.</b> Es lo que más sube la visibilidad de las páginas que no son top 3.</div></li>
+    </ul>
+  </div>
+
+  <div class="team">
+    <h3>📌 Para el equipo · acción de la semana</h3>
+    <div class="items">
+      <div class="it"><div class="num">01</div><p><b>Revisar exact/phrase match en AIO.</b> Comprobar qué campañas ya muestran anuncios dentro de AI Overviews y ajustar pujas de marca esta semana.</p></div>
+      <div class="it"><div class="num">02</div><p><b>Auditar el feed de Merchant Center.</b> Disponibilidad explícita y resolución mínima de imagen antes de enero de 2027.</p></div>
+      <div class="it"><div class="num">03</div><p><b>Añadir citas externas fiables.</b> 2-3 referencias a fuentes de autoridad en las páginas de producto o categoría con peor presencia en respuestas de IA.</p></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="ft-top">
+      <div>📰 <b>SEO Daily</b> — informe generado automáticamente cada mañana. Las cifras y afirmaciones provienen de las fuentes enlazadas; <b>verifica siempre</b> antes de tomar decisiones críticas.</div>
+      <a class="archive-link" href="archive/index.html">🗂️ Hemeroteca →</a>
+    </div>
+    <div class="srclist">
+      <a href="https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/" target="_blank" rel="noopener">PPC Land</a>
+      <a href="https://www.seroundtable.com/december-2026-google-webmaster-report-42657.html" target="_blank" rel="noopener">Search Engine Roundtable</a>
+      <a href="https://rankmath.com/google-update/december-2026-core-update/" target="_blank" rel="noopener">Rank Math</a>
+      <a href="https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770" target="_blank" rel="noopener">Search Engine Land</a>
+      <a href="https://www.sterlingsky.ca/the-state-of-local-seo-in-2026/" target="_blank" rel="noopener">SterlingSky</a>
+      <a href="https://www.screamingfrog.co.uk/blog/seo-spider-23/" target="_blank" rel="noopener">Screaming Frog</a>
+      <a href="https://fluxwriter.com/blog/multilingual-international-seo-2026" target="_blank" rel="noopener">FluxWriter</a>
+      <a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener">Wikipedia GEO</a>
+    </div>
+  </footer>
+
+</main>
+<script>(function(){var m=document.getElementById('tk');if(m){m.innerHTML+=m.innerHTML;}})();</script>
+<script>
+(function(){
+  var data; try { data = [["jul '25",15],["jul '26",43]]; } catch(e){ data = []; }
+  var unit = "%";
+  var host = document.getElementById('linechart');
+  if(!host) return;
+  if(!Array.isArray(data) || data.length < 2){ host.innerHTML = '<div style="color:var(--muted);font-size:13px;padding:12px 0">Hoy no hay una serie de datos verificable que graficar.</div>'; return; }
+  var W=760,H=270,PL=18,PR=24,PT=26,PB=34;
+  var vals = data.map(function(d){return +d[1]});
+  var max = Math.max.apply(null,vals), min = Math.min.apply(null,vals);
+  var sp = (max-min) || (max||1);
+  var top = max + sp*0.18, bot = Math.max(0, min - sp*0.18), rng = (top-bot)||1, n = data.length;
+  function X(i){ return PL + (W-PL-PR)*(n===1?0.5:i/(n-1)); }
+  function Y(v){ return PT + (H-PT-PB)*(1-(v-bot)/rng); }
+  var s='';
+  for(var g=0;g<=3;g++){ var gy=(PT+(H-PT-PB)*g/3).toFixed(1); s+='<line class="gl" x1="'+PL+'" y1="'+gy+'" x2="'+(W-PR)+'" y2="'+gy+'"/>'; }
+  var line = data.map(function(d,i){return X(i).toFixed(1)+','+Y(d[1]).toFixed(1)}).join(' ');
+  var area = line+' '+(W-PR)+','+(H-PB)+' '+PL+','+(H-PB);
+  s+='<defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="var(--ia)" stop-opacity="0.28"/><stop offset="100%" stop-color="var(--ia)" stop-opacity="0"/></linearGradient></defs>';
+  s+='<polygon points="'+area+'" fill="url(#ag)"/>';
+  s+='<polyline class="ln" points="'+line+'"/>';
+  data.forEach(function(d,i){ var cx=X(i).toFixed(1), cy=Y(d[1]); s+='<circle class="dot" cx="'+cx+'" cy="'+cy.toFixed(1)+'" r="4.5"/>'; s+='<text class="vlab" x="'+cx+'" y="'+(cy-11).toFixed(1)+'" text-anchor="middle">'+d[1]+unit+'</text>'; s+='<text class="xlab" x="'+cx+'" y="'+(H-12)+'" text-anchor="middle">'+d[0]+'</text>'; });
+  host.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Gráfico de líneas">'+s+'</svg>';
+})();
+</script>
+</body>
+</html>
